@@ -8,7 +8,7 @@ import MyTransaction from "../pages/MyTransaction/MyTransaction";
 import PageNotFound from "../pages/PageNotFound/PageNotFound";
 import Reports from "../pages/Reports/Reports";
 import PrivetRoutes from "./PrivetRoutes";
-import MyProfile from "../pages/MyProfile/Myprofile";
+import MyProfile from "../pages/MyProfile/MyProfile"
 import TransactionDetails from "../pages/TransactionDetails/TransactionDetails";
 import ForgetPassword from "../pages/ForgetPassword/ForgetPassword";
 export const router = createBrowserRouter([
