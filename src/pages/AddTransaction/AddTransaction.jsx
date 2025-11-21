@@ -43,7 +43,7 @@ const AddTransaction = () => {
     };
 
     try {
-      const res = await fetch("https://server-nu-steel.vercel.app/addtranstion", {
+      const res = await fetch("https://server-nu-steel.vercel.app/transtionAdded", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(newTransaction),
